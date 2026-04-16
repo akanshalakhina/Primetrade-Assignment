@@ -1,5 +1,7 @@
 # Backend Developer Internship Assignment – Complete Solution
 
+**Deployed Link** - https://primetradeassignment-peach.vercel.app/
+
 This repository contains a **production-style backend-focused system** with a supporting frontend UI:
 
 - ✅ JWT Authentication (Register/Login/Me)
