@@ -145,10 +145,4 @@ Frontend runs at: `http://localhost:5173`
 
 ---
 
-## Suggested Improvements (Optional for further upgrades)
 
-- Redis caching for heavy list endpoints
-- Queue + worker for async jobs
-- Refresh tokens + token revocation strategy
-- CI/CD with test + lint gates
-- Multi-tenant support and audit logging
